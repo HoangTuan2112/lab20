@@ -1,0 +1,5 @@
+{"_id":{"$oid":"689036598544ceaba31c8cdb"},"name":"Trần Thị B","email":"b.tran@example.com","age":30}
+{"_id":{"$oid":"689036598544ceaba31c8cdc"},"name":"Lê Văn C","email":"c.le@example.com","age":22}
+{"_id":{"$oid":"689036598544ceaba31c8cdd"},"name":"Phạm Thị D","email":"d.pham@example.com","age":22}
+{"_id":{"$oid":"689036598544ceaba31c8cde"},"name":"Hoàng Văn E","email":"e.hoang@example.com","age":22}
+{"_id":{"$oid":"68903b088544ceaba31c8cdf"},"name":"Alice","email":"a.nguyen@example.com","age":31}

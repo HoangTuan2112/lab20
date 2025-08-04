@@ -1,0 +1,2 @@
+{"_id":{"$oid":"689036158544ceaba31c8cd8"},"orderId":"ORD001","customerName":"Nguyễn Văn A","orderDate":{"$date":"2025-08-01T00:00:00Z"},"totalAmount":250.5}
+{"_id":{"$oid":"689036158544ceaba31c8cd9"},"orderId":"ORD002","customerName":"Trần Thị B","orderDate":{"$date":"2025-08-03T00:00:00Z"},"totalAmount":120}

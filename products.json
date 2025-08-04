@@ -1,0 +1,3 @@
+{"_id":{"$oid":"689035cf8544ceaba31c8cd5"},"name":"iPhone 15","price":999,"category":"electronics"}
+{"_id":{"$oid":"689035cf8544ceaba31c8cd6"},"name":"Nike Air Max","price":150,"category":"fashion"}
+{"_id":{"$oid":"689035cf8544ceaba31c8cd7"},"name":"The Pragmatic Programmer","price":45,"category":"books"}
